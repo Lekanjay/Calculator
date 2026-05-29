@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="calc.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="display">
+        <input type="text" id="display" readonly />
+      </div>
+      <div class="row1">
+        <button class="erase-all">A</button>
+        <button class="erase">D</button>
+        <button class="operator">/</button>
+      </div>
+
+      <div class="row2">
+        <button class="num">7</button>
+        <button class="num">8</button>
+        <button class="num">9</button>
+        <button class="operator">*</button>
+      </div>
+
+      <div class="row3">
+        <button class="num">4</button>
+        <button class="num">5</button>
+        <button class="num">6</button>
+        <button class="operator">-</button>
+      </div>
+
+      <div class="row4">
+        <button class="num">1</button>
+        <button class="num">2</button>
+        <button class="num">3</button>
+        <button class="operator">+</button>
+      </div>
+      <div class="row5">
+        <button class="num" id="zero">0</button>
+        <button class="decimal">.</button>
+        <button class="equals">=</button>
+      </div>
+    </div>
+  </body>
+</html>
